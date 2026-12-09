@@ -10,6 +10,7 @@ add_library(phonebook_core STATIC
     src/model/PhoneNumber.cpp
     src/model/Contact.cpp
     src/validation/Validator.cpp
+    src/storage/FileStorage.cpp
 )
 
 target_include_directories(phonebook_core PUBLIC
