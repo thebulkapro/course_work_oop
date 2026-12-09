@@ -9,6 +9,7 @@ add_library(phonebook_core STATIC
     src/model/Date.cpp
     src/model/PhoneNumber.cpp
     src/model/Contact.cpp
+    src/validation/Validator.cpp
 )
 
 target_include_directories(phonebook_core PUBLIC
