@@ -1,0 +1,12 @@
+build/
+cmake-build-*/
+.vscode/
+.idea/
+*.user
+*.o
+*.obj
+*.exe
+.DS_Store
+report/
+data/contacts.txt
+config.local.txt
