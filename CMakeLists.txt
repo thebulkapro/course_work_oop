@@ -24,3 +24,10 @@ add_executable(phonebook_console
 )
 
 target_link_libraries(phonebook_console PRIVATE phonebook_core)
+
+enable_testing()
+add_executable(phonebook_tests
+    tests/test_phonebook.cpp
+)
+target_link_libraries(phonebook_tests PRIVATE phonebook_core)
+add_test(NAME phonebook_unit_tests COMMAND phonebook_tests)
