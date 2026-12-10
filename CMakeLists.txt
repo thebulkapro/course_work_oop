@@ -17,3 +17,10 @@ add_library(phonebook_core STATIC
 target_include_directories(phonebook_core PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
+
+add_executable(phonebook_console
+    src/ui/ConsoleUI.cpp
+    src/main_console.cpp
+)
+
+target_link_libraries(phonebook_console PRIVATE phonebook_core)
