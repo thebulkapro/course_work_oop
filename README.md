@@ -31,3 +31,26 @@
 - Дата рождения *(меньше текущей даты)*
 - Email *(обязательное)*
 - Телефонные номера: рабочий, домашний, служебный — в любом количестве *(минимум 1 обязательный)*
+
+## Сборка и запуск
+```bash
+cmake -S . -B build
+cmake --build build
+```
+
+Для выбора хранилища по умолчанию на этапе сборки:
+```bash
+cmake -S . -B build -DPHONEBOOK_DEFAULT_STORAGE=postgres
+```
+
+Запуск (хранилище берётся из `config.txt` или переопределяется аргументами):
+```bash
+./build/phonebook_qt
+./build/phonebook_qt --storage=postgres --pg="host=localhost port=5432 dbname=phonebook user=postgres"
+./build/phonebook_console --storage=file --file=data/contacts.txt
+```
+
+Тесты:
+```bash
+ctest --test-dir build --output-on-failure
+```
