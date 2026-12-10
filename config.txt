@@ -1,0 +1,8 @@
+# Тип хранилища: file или postgres
+storage=file
+
+# Путь к файлу контактов (при storage=file)
+file_path=data/contacts.txt
+
+# Строка подключения к PostgreSQL (при storage=postgres)
+pg_conninfo=host=localhost port=5432 dbname=phonebook user=postgres
