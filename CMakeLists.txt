@@ -11,6 +11,7 @@ add_library(phonebook_core STATIC
     src/model/Contact.cpp
     src/validation/Validator.cpp
     src/storage/FileStorage.cpp
+    src/core/PhoneBook.cpp
 )
 
 target_include_directories(phonebook_core PUBLIC
